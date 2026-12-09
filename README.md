@@ -66,6 +66,10 @@ Building offline-first web tools, interactive 3D worlds, game mods, and hardware
 ![Transformers.js](https://img.shields.io/badge/Transformers.js-1E293B?style=flat-square&logo=huggingface&logoColor=FFD21E)
 ![LoRA / QLoRA](https://img.shields.io/badge/LoRA_%2F_QLoRA-Fine--Tuning-7C3AED?style=flat-square)
 ![LLM APIs](https://img.shields.io/badge/LLM_APIs-OpenRouter_%7C_AI_Studio-10A37F?style=flat-square&logo=openai&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-Local_LLM-000000?style=flat-square&logo=ollama&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX_Runtime-Edge_AI-005CED?style=flat-square&logo=onnx&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-RAG_%26_Agents-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Vector DB](https://img.shields.io/badge/Vector_DB-FAISS_%7C_Chroma-E11D48?style=flat-square)
 
 **Embedded Systems & IoT**  
 ![ESP32](https://img.shields.io/badge/ESP32_%2F_ESP32--S3-E7352C?style=flat-square&logo=espressif&logoColor=white)
