@@ -95,7 +95,12 @@ Building offline-first web tools, interactive 3D worlds, game mods, and hardware
 
 ---
 
-### 📊 GitHub Overview
+## 📊 GitHub Overview
+
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Taylor447&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=Taylor447&layout=compact&langs_count=8&theme=transparent&hide_border=true" alt="Top Languages" />
+</p>
 
 <div align="center">
 
