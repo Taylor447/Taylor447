@@ -7,7 +7,6 @@
 Building offline-first web tools, interactive 3D worlds, game mods, and hardware prototypes.
 
 [![TaylorFlow](https://img.shields.io/badge/TaylorFlow-Live_App-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://taylor447.github.io/TaylorFlow/)
-[![PhotoLens](https://img.shields.io/badge/PhotoLens-Repo-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Taylor447/PhotoLens)
 [![ChessBotAndroid](https://img.shields.io/badge/ChessBotAndroid-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://github.com/Taylor447/ChessBotAndroid)
 [![All Repositories](https://img.shields.io/badge/Explore-All_Repos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Taylor447?tab=repositories)
 
@@ -33,7 +32,6 @@ Building offline-first web tools, interactive 3D worlds, game mods, and hardware
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **TaylorFlow** | Offline-first Progressive Web App for practicing IELTS Speaking by topic with Liquid Glass UI, real-time audio waveform analysis, band estimation, and phrase bank. | `HTML5` `CSS3` `JavaScript` `Web Audio API` `PWA` | [Live Demo](https://taylor447.github.io/TaylorFlow/) · [Source](https://github.com/Taylor447/TaylorFlow) |
-| **PhotoLens** | Lightweight browser-based photography and image utility tool built with pure front-end technologies. | `JavaScript` `HTML5` `CSS3` | [Source](https://github.com/Taylor447/PhotoLens) |
 
 #### 🤖 AI, Embedded Systems & Hardware
 
