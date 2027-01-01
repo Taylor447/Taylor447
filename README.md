@@ -101,9 +101,3 @@ Building offline-first web tools, interactive 3D worlds, game mods, and hardware
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=Taylor447&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=Taylor447&layout=compact&langs_count=8&theme=transparent&hide_border=true" alt="Top Languages" />
 </p>
-
-<div align="center">
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Taylor447&layout=compact&theme=github_dark&hide_border=true)
-
-</div>
