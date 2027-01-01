@@ -37,7 +37,6 @@ Building offline-first web tools, interactive 3D worlds, game mods, and hardware
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Tailoi Watch Fit N1** | Custom ESP32-S3 smartwatch prototype featuring a 1.28" GC9A01 round capacitive touch LCD and activity tracking. | `C/C++` `ESP32-S3` `Embedded` | *Hardware Prototype* |
 | **ChessBotAndroid** | Automated chess engine and move-calculation bot engineered for Android environments. | `C++` | [Source](https://github.com/Taylor447/ChessBotAndroid) 
 | **Hazardous Current Alert System** | Real-time electrical current monitoring and overcurrent hazard warning system built with microcontrollers and current sensing modules for electrical safety. | `C/C++` `ESP32` `Arduino` `ACS712` `IoT` | *IoT Hardware Prototype* |
 
